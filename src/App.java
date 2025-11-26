@@ -1,7 +1,9 @@
+import matematicas.FuncionesMatematicas;
 
-public class App {
+public class App implements FuncionesMatematicas {    
     
-    public static void main(String[] args) throws Exception {
+    public static void main(String[] args) throws Exception {       
+
         // 1. esCapicua
         System.out.println("El 464 "+(FuncionesMatematicas.esCapicua(464)?"es capicúa":"no es capicúa"));
 
@@ -45,7 +47,7 @@ public class App {
         // 10. quitaPorDelante
         System.out.println("Si al 78604321 se le quitan por delante 4 dígitos, se queda como " + FuncionesMatematicas.quitaPorDelante(78604321, 4));
         System.out.println("Si al 78604000 se le quitan por delante 2 dígitos, se queda como " + FuncionesMatematicas.quitaPorDelante(78604000, 2));
-
+        
         // 11. pegaPorDetras
         System.out.println("Si al 567 se le pega por detrás el 1 da el " + FuncionesMatematicas.pegaPorDetras(567, 1));
         System.out.println("Si al 33 se le pega por detrás el 0 da el " + FuncionesMatematicas.pegaPorDetras(33, 0));

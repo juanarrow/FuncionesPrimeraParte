@@ -1,3 +1,4 @@
+package matematicas;
 /*
             1. esCapicua: Devuelve verdadero si el número que se pasa como parámetro es capicúa y falso en caso
             contrario.
@@ -20,6 +21,7 @@
             14. juntaNumeros: Pega dos números para formar uno.
         */
 public interface FuncionesMatematicas {
+    
     // ─────────────────────────────────────────────
     //  FUNCIONES COMPLEJAS (dependen de muchas otras)
     // ─────────────────────────────────────────────
